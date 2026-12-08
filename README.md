@@ -6,7 +6,14 @@
 <img width= "200" src= "https://imgur.com/QmQewqg.png<p align="center"> 
 <p></p>
 
-<p align="center">  $\color{#7F7E86}{\text{brooo}}$ 
+<p align="center">  $\color{#7F7E86}{\text{As if, as if staring at a gravesite
+'Til I become a gravesite
+Would it make me a still life??
+As if I knew what I knew
+But I don't so I do what I do
+So I go with the flow 'til I'm blue
+As if the notion to know shit
+Could save no one from nothing}$ 
 
 
 
